@@ -1,0 +1,32 @@
+[
+  {
+    "id": "1",
+    "name": "Black Forest",
+    "price": 250000,
+    "description": "Kue cokelat lembut dengan lapisan krim dan ceri segar",
+    "image": "/uploads/product-1.jpg",
+    "updatedAt": 1701234577000,
+    "isBestSeller": true,
+    "favoriteCount": 42
+  },
+  {
+    "id": "2",
+    "name": "Red Velvet",
+    "price": 280000,
+    "description": "Kue red velvet dengan cream cheese frosting",
+    "image": "/uploads/product-2.jpg",
+    "updatedAt": 1701234577000,
+    "isBestSeller": false,
+    "favoriteCount": 28
+  },
+  {
+    "id": "3",
+    "name": "Rainbow Cake",
+    "price": 320000,
+    "description": "Kue bertingkat dengan 7 warna ceria",
+    "image": "/uploads/product-3.jpg",
+    "updatedAt": 1701234577000,
+    "isBestSeller": true,
+    "favoriteCount": 56
+  }
+]

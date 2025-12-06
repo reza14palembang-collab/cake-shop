@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin - Sweet Home Bakery</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Nunito:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/admin.css">
+</head>
+<body>
+    <!-- Login Section -->
+    <div id="login-section" class="login-container">
+        <div class="login-box">
+            <h2>🔐 Admin Login</h2>
+            <form id="login-form">
+                <input type="text" id="username" placeholder="Username" required>
+                <input type="password" id="password" placeholder="Password" required>
+                <button type="submit">Login</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Admin Dashboard -->
+    <div id="admin-dashboard" class="admin-dashboard" style="display: none;">
+        <header class="admin-header">
+            <h1>🧁 Admin Dashboard - Sweet Home Bakery</h1>
+            <button id="logout-btn" class="logout-btn">Logout</button>
+        </header>
+
+        <div class="admin-container">
+            <!-- Add Product Form -->
+            <section class="add-product-section">
+                <h2>Tambah Produk Baru</h2>
+                <form id="add-product-form" class="product-form">
+                    <input type="text" id="product-name" placeholder="Nama Kue" required>
+                    <input type="number" id="product-price" placeholder="Harga" required>
+                    <textarea id="product-description" placeholder="Deskripsi" required></textarea>
+                    <label>
+                        <input type="checkbox" id="is-best-seller"> Best Seller
+                    </label>
+                    <input type="file" id="product-image" accept="image/*" required>
+                    <button type="submit">Tambah Produk</button>
+                </form>
+            </section>
+
+            <!-- Products Table -->
+            <section class="products-table-section">
+                <h2>Daftar Produk</h2>
+                <div class="table-container">
+                    <table id="products-table">
+                        <thead>
+                            <tr>
+                                <th>Gambar</th>
+                                <th>Nama</th>
+                                <th>Harga</th>
+                                <th>Deskripsi</th>
+                                <th>Best Seller</th>
+                                <th>Favorite</th>
+                                <th>Aksi</th>
+                            </tr>
+                        </thead>
+                        <tbody id="products-tbody">
+                            <!-- Products will be loaded here -->
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <!-- Edit Modal -->
+    <div id="edit-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>Edit Produk</h2>
+            <form id="edit-product-form" class="product-form">
+                <input type="hidden" id="edit-product-id">
+                <input type="text" id="edit-product-name" placeholder="Nama Kue" required>
+                <input type="number" id="edit-product-price" placeholder="Harga" required>
+                <textarea id="edit-product-description" placeholder="Deskripsi" required></textarea>
+                <label>
+                    <input type="checkbox" id="edit-is-best-seller"> Best Seller
+                </label>
+                <input type="file" id="edit-product-image" accept="image/*">
+                <button type="submit">Update Produk</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="/js/admin.js"></script>
+</body>
+</html>
